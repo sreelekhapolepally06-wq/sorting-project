@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sorting Visualizer</h1>
+
+<label>Algorithm:</label>
+<select id="algo" onchange="updateComplexity()">
+    <option value="bubble">Bubble Sort</option>
+    <option value="selection">Selection Sort</option>
+    <option value="insertion">Insertion Sort</option>
+</select>
+
+<label>Speed:</label>
+<select id="speed">
+    <option value="1000">Slow</option>
+    <option value="500">Medium</option>
+    <option value="200">Fast</option>
+</select>
+
+<br>
+
+<button onclick="generateArray()">Generate</button>
+<button onclick="generateSteps()">Start</button>
+<button onclick="prevStep()">⬅ Prev</button>
+<button onclick="nextStep()">Next ➡</button>
+<button onclick="togglePlay()" id="playBtn">▶ Play</button>
+
+<div id="complexityBox">
+    <p>Time: <span id="complexity"></span></p>
+    <p>Space: <span id="spaceComplexity"></span></p>
+</div>
+
+<!-- 🔥 New structure -->
+<div id="array-container">
+    <div id="bars"></div>
+    <div id="indices"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
